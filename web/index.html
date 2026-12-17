@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0C3453" />
+    <title>Diatinf X</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="brand" id="brandButton" aria-label="Ir para o início">
+        <span>Diatinf</span><strong>X</strong>
+      </button>
+      <button class="avatar" id="headerAvatar" aria-label="Abrir perfil">?</button>
+    </header>
+
+    <main id="app" class="app-shell"></main>
+
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <button data-view="feed" class="nav-item active" aria-label="Página inicial">
+        <span>⌂</span><small>Início</small>
+      </button>
+      <button data-view="search" class="nav-item" aria-label="Pesquisar">
+        <span>⌕</span><small>Buscar</small>
+      </button>
+      <button data-view="compose" class="nav-item compose-nav" aria-label="Nova publicação">
+        <span>＋</span>
+      </button>
+      <button data-view="mine" class="nav-item" aria-label="Minhas publicações">
+        <span>▤</span><small>Meus posts</small>
+      </button>
+      <button data-view="profile" class="nav-item" aria-label="Meu perfil">
+        <span>○</span><small>Perfil</small>
+      </button>
+    </nav>
+
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
