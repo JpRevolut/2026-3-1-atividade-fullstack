@@ -59,5 +59,5 @@ npm test
 
 ### Vídeo
 
-[Vídeo do projeto em execução](./Diatinf%20X%20-%20Google%20Chrome%202026-12-17%2019-30-56.mp4)
+[Abrir ou baixar o vídeo do projeto](https://raw.githubusercontent.com/JpRevolut/2026-3-1-atividade-fullstack/main/Diatinf%20X%20-%20Google%20Chrome%202026-12-17%2019-30-56.mp4)
 ---
